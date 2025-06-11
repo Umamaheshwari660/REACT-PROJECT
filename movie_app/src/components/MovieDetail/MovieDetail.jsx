@@ -1,43 +1,3 @@
-// import React from "react";
-// import { useParams } from "react-router-dom";
-// import { movies } from "../../data/movies";
-
-// // import { movies } from "../data/movies";
-// import "./MovieDetail.css";
-
-// const MovieDetail = () => {
-//   const { id } = useParams();
-//   const movie = movies.find((m) => m.id === parseInt(id));
-
-//   if (!movie) return <div>Movie not found</div>;
-
-//   return (
-//     <div className="movie-detail">
-//       <div className="banner">
-//         <img src={movie.banner} alt={movie.title} />
-//       </div>
-//       <div className="info">
-//         <h1>{movie.title}</h1>
-//         <p>{movie.description}</p>
-//       </div>
-//       <div className="trailer">
-//         <iframe
-//           width="100%"
-//           height="500"
-//           src={`https://www.youtube.com/embed/${movie.youtubeTrailerId}`}
-//           frameBorder="0"
-//           allowFullScreen
-//         ></iframe>
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default MovieDetail;
-
-
-
-
 import React from "react";
 import { useParams } from "react-router-dom";
 import { movies } from "../../data/movies";
@@ -76,6 +36,18 @@ const MovieDetail = () => {
       </div>
 
       <div className="trailer">
+        
+        <h2>Movies</h2>
+        <iframe 
+          width="70%"
+          height="500"
+          src={`https://www.youtube.com/embed/${movie.youtubeTrailerId}`}
+          frameBorder="0"
+          allowFullScreen
+        ></iframe>
+      </div>
+
+         <div className="trailer">
         
         <h2>Movies</h2>
         <iframe 
