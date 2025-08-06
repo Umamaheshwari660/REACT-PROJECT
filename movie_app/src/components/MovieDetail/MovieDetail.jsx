@@ -1,6 +1,7 @@
 import React from "react";
 import { useParams } from "react-router-dom";
 import { movies } from "../../data/movies";
+
 import "./MovieDetail.css";
 
 const MovieDetail = () => {

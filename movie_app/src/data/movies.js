@@ -1,6 +1,3 @@
-
-
-
 export const movies = [
   {
     id: 1,
@@ -8,7 +5,7 @@ export const movies = [
     image: "https://images.filmibeat.com/ph-big/2011/12/ishq_13250487818.jpg",
     banner: "https://wallpapercave.com/wp/wp5000965.jpg",
     description: "A romantic thriller starring Nithiin and Nithya Menen.",
-    youtubeTrailerId: "_eoiB7wq3Kg",
+    youtubeTrailerId: "0Qa2QC0DQp8",
     
   },
   {
@@ -166,7 +163,7 @@ export const movies = [
   {
     id: 21,
     title: "Frieren: Beyond Journey's End",
-    image: "https://cdn.archonia.com/images/1-104076061-2-2-original1/frieren-beyond-journeys-end-vol-03-gn-manga.jpg",
+    image: "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781974738601/frieren-beyond-journeys-end-vol-8-9781974738601_hr.jpg",
     banner: "https://static1.cbrimages.com/wordpress/wp-content/uploads/2023/08/frieren-beyond-journey-s-end.jpg",
     description: "A romantic thriller starring Nithiin and Nithya Menen.",
     youtubeTrailerId: "Iwr1aLEDpe4"
@@ -230,7 +227,7 @@ export const movies = [
   {
     id: 29,
     title: "Rick and Morty",
-    image: "https://www.enwallpaper.com/wp-content/uploads/2021/09/rick-y-morty-fanart-2020-6344.jpg",
+    image: "https://m.media-amazon.com/images/I/81LBOJBgHwL._UF1000,1000_QL80_.jpg",
     banner: "https://images.hdqwalls.com/wallpapers/rick-and-morty-4k-zp.jpg",
     description: "A feel-good drama starring Nagarjuna and Karthi.",
     youtubeTrailerId: "qbHYYXj2gMc"
@@ -324,5 +321,3 @@ export const movies = [
     youtubeTrailerId: "ORO_QfEmD_I"
   }
 ];
-
-
