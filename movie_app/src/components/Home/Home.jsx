@@ -4,6 +4,10 @@ import Slideshow from "../Slideshow/Slideshow";
 import MovieCard from "../MovieCard/MovieCard"; // Import your MovieCard
 import Movielist from "../Movielist/Movielist";
 import "./Home.css"; // optional for styling
+import TopRated from "../MovieSections/TopRated";
+import TvSeries from "../MovieSections/TvSeries";
+
+
 
 const Home = () => {
   const navigate = useNavigate();
@@ -35,27 +39,38 @@ const Home = () => {
           </button>
         </div>
 
-  <Movielist />
+   
 
-        <div className="trending-header3">
-          <h2>Trending series</h2>
+     
+        
+
+ 
+<TopRated />
+
+
+
+        <div className="trending-header2">
+          <h2>TV series</h2>
           <button className="view-all" onClick={() => navigate("/movies")}>
             View All
           </button>
         </div>
 
-  <Movielist />
 
-        <div className="trending-header4">
-          <h2>Top rated series</h2>
+
+<TvSeries />
+
+
+
+
+  <div className="trending-header2">
+          <h2>Popular</h2>
           <button className="view-all" onClick={() => navigate("/movies")}>
             View All
           </button>
         </div>
 
-  <Movielist />
-
-
+ 
     </>
   );
 };

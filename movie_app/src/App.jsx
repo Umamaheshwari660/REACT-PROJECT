@@ -85,7 +85,7 @@ import Home from "./components/Home/Home";
 import MovieDetail from "./components/MovieDetail/MovieDetail";
 import TrendingMovies from "./components/TrendingMovies/TrendingMovies";
 import ViewAll from "./components/ViewAll/ViewAll";
-import Tvseries from "./components/Tvseries/Tvseries";
+
 
 import "./App.css";
 
@@ -107,7 +107,7 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/movies" element={<ViewAll />} />
-        <Route path="/tvseries" element={<Tvseries />} />
+      
         <Route path="/movie/:id" element={<MovieDetail />} />
         <Route path="/trending" element={<TrendingMovies />} />
       </Routes>

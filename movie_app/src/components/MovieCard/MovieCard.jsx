@@ -7,7 +7,6 @@
 
 //   return (
 
-
     
 //     <div className="movie-card" onClick={() => navigate(`/movie/${movie.id}`)}>
 //         {/* <img src="movie.jpg" alt="Movie Title" /> */}

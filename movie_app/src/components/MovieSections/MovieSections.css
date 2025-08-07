@@ -1,0 +1,51 @@
+/* src/components/TopRated/TopRated.css */
+
+.toprated-scroll-container {
+  overflow-x: auto;
+  padding: 20px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.toprated-heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.toprated-movie-list {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+}
+
+
+
+.section-scroll-container {
+  overflow-x: auto;
+  padding: 20px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.section-heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.section-list {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+}
+
+
+.movie-card {
+  flex: 0 0 calc(20% - 20px);
+  scroll-snap-align: start;
+  min-width: 200px;
+  max-width: 200px;
+}
